@@ -1,0 +1,34 @@
+# Archivos y carpetas de descargas
+descargas/
+*.mp4
+*.m4a
+*.mp3
+*.webm
+*.mkv
+*.srt
+*.vtt
+
+# Datos personales y sensibles
+cookies.txt
+urls.txt
+dirs.txt
+CONSOLIDADO_*.txt
+ESTRUCTURA_PROYECTO.txt
+
+# Python y entorno
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+dist/
+build/
+*.spec
+
+# Sistema y editores
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
